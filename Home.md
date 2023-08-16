@@ -1,0 +1,24 @@
+# Welcome to Aaron's TEALS wiki!
+This repo contains content and examples used for activities throughout the school year to explore software tools and languages.
+
+#### Prerequisite: Sign up for github
+1. Go to https://github.com
+2. Click "Sign up" in the top right corner:
+  ![A screenshot of the github homepage with a callout to the sign-up button.](https://github.com/apjez/TEALS/img/github-signup.jpg)
+3. Enter your email address.
+4. Choose a secure password.
+5. Choose a username (people will be able to see this, so keep it professional).
+6. Verify your account.
+
+## Software Technologies
+1. [Introduction to Git](st/1-intro-to-git)
+2. [Introduction to Binder](st/2-intro-to-binder)
+
+## Web Design
+
+## Python
+
+## Machine Learning
+
+
+
