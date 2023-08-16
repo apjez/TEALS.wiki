@@ -4,7 +4,7 @@ This repo contains content and examples used for activities throughout the schoo
 #### Prerequisite: Sign up for github
 1. Go to https://github.com
 2. Click "Sign up" in the top right corner:
-  ![A screenshot of the github homepage with a callout to the sign-up button.](https://github.com/apjez/TEALS/img/github-signup.jpg)
+  ![A screenshot of the github homepage with a callout to the sign-up button.](https://github.com/apjez/TEALS/blob/02b8f7c929e80389cff9669865581926929e9435/img/github-signup.jpg)
 3. Enter your email address.
 4. Choose a secure password.
 5. Choose a username (people will be able to see this, so keep it professional).
