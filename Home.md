@@ -11,8 +11,8 @@ This repo contains content and examples used for activities throughout the schoo
 6. Verify your account.
 
 ## Software Technologies
-1. [Introduction to Git](st-1-intro-to-git)
-2. [Introduction to Binder](st-2-intro-to-binder)
+1. [Introduction to Git](ST-1-intro-to-git)
+2. [Introduction to Binder](ST-2-intro-to-binder)
 
 ## Web Design
 
