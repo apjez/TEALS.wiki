@@ -14,7 +14,7 @@ This repo contains content and examples used for activities throughout the schoo
 1. [Introduction to Git](ST-1-intro-to-git)
 2. [Introduction to Binder](ST-2-intro-to-binder)
 
-## Web Design
+## Web Development
 
 ## Python
 
