@@ -13,10 +13,18 @@ This repo contains content and examples used for activities throughout the schoo
 ## Software Technologies
 1. [Introduction to Git](ST-1-intro-to-git)
 2. [Introduction to Binder](ST-2-intro-to-binder)
+3. [Overview of Languages](ST-3-overview-of-languages)
+
+## Computer Machinery
+1. [Inside a PC](CM-1-inside-a-pc)
+2. [Operating Systems](CM-1-operating-systems)
 
 ## Web Development
 
 ## Python
+1. [What is Python](P-1-what-is-python)
+2. [Why Use Python](P-2-why-use-python)
+3. [Data Objects](P-3-data-objects)
 
 ## Machine Learning
 
