@@ -23,3 +23,16 @@ The website we will create will be hosted on Github pages, a free platform used 
 - Automatic updates: any time you commit changes to your repo, Github actions will rebuild and deploy the new version of your website. This allows you to stage updates and commit when ready, controlling the timeline for content release.
 - Jekyll themes: beyond explicitly crafting your own website theme and styles, you can apply templates using Jekyll, and reduce content to simpler markdown files.
     - A really powerful approach is to maintain your markdown development in a separate branch from the production website, and have Jekyll build files into the appropriate branch. This way, you can decouple changes to the underlying source files from the published content, for a better managed setup.
+
+### HTML
+HTML, or HyperText Markup Language, is the standard markup language for content meant to be displayed in a web browser. Browsers like Chrome, Firefox, and Safari receive HTML documents, either from a web server or local filesystem, and render the content to produce 
+
+### CSS
+Cascading Style Sheets, abbreviated as CSS, describes how to present a document written in a markup language such as HTML. The reason we use CSS is to separate the content and presentation, allowing for a setup that is more:
+- accessible (correct semantics and user expectations),
+- flexible (easier to stylize),
+- responsive (faster to load), and
+- cohesive (uniform page layout).
+
+### Javascript
+Javascript (not to be confused with Java) is a language used to create dynamic content in websites.
