@@ -4,6 +4,17 @@ In this exercise, we will explore the basics of web development as we create a p
 - Is lasting, durable, public, and materially present. By creating a public website using a publicly hosted service, we meet these requirements.
 - Demonstrates an understanding of the concepts taught throughout the course. Beyond the content authored on the website, the underlying HTML, CSS, and javascript shows that the taught material can be applied in practice.
 
+Our goal is to create a personal website that includes at least:
+1. Three (3) unique pages with navigation between pages
+2. One (1) image
+3. One (1) hyperlink to an external page
+4. Some degree of text formatting (e.g., headings, centered, etc.)
+
+Additionally, we want to use our page to explore [accessibility standards](https://www.ada.gov/resources/web-guidance/) and [website portability](https://digital.gov/2013/06/11/responsive-design/), including elements like:
+1. Color combinations that provide high-contrast between text and background.
+2. Alternative text on images for individuals using screen readers.
+3. Content that is able to respond to different browsers (desktop, mobile, etc.) and still be legible.
+
 ### Github Pages
 The website we will create will be hosted on Github pages, a free platform used by many researchers and developers to publicize their work. There are many advantages of using pages to host your website as a developer including, but not limited to:
 - Domain name services: rather than having to procure and maintain your own domain name, your website by default can be accessed at &lt;your_username&gt;.github.io.
