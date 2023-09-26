@@ -1,4 +1,4 @@
-# HTML Basics
+# Web Development
 
 In this exercise, we will explore the basics of web development as we create a personal Github pages website as an educational or learning artifact. By definition, such an artifact:
 - Is lasting, durable, public, and materially present. By creating a public website using a publicly hosted service, we meet these requirements.
